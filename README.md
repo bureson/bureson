@@ -28,7 +28,7 @@ Serverless on Firebase and AWS, deployments that run themselves, and AI where it
 | | Project | What it is | Built with |
 |---|---|---|---|
 | 🌌 | [**Portfolio**](https://github.com/bureson/portfolio-webpage-firebase) | A personal site under a night sky: projects, a blog, visited countries, flights and a dive log, at [ondrejbures.com](https://www.ondrejbures.com) | React, Vite, Firebase |
-| 🎬 | [**Cast Finder**](https://github.com/bureson/actor-lookup) | Pick movies, shows or actors and see who and what they share | Vue 3, Vercel Functions, TMDB |
+| 🎬 | [**Cast Finder**](https://github.com/bureson/actor-lookup) | Pick movies, shows or actors and see who and what they share, at [movie.ondrejbures.com](https://movie.ondrejbures.com) | Vue 3, Vercel Functions, TMDB |
 | 🛋️ | [**Couchpad**](https://github.com/bureson/couchpad) | A touchpad, media keys and a keyboard for a Windows PC, served to your phone's browser from one Python file | Python, no dependencies |
 | 🥾 | [**Robbers Footpath**](https://github.com/bureson/robbers-footpath-nextjs) | The site of Loupežnická pěšina, a Czech hiking and cycling event with routes from 9 to 80 km, at [loupeznickapesina.cz](https://www.loupeznickapesina.cz) | Next.js, Supabase, Leaflet |
 | 🏠 | [**Smart Home**](https://github.com/bureson/smart-home) | A calm, glanceable Home Assistant dashboard for a flat, in English and Czech | Home Assistant, Raspberry Pi |
@@ -39,12 +39,24 @@ Serverless on Firebase and AWS, deployments that run themselves, and AI where it
 
 ## ⚡ What I'm focused on
 
-| | |
-|---|---|
-| 🎨 **Frontend** | Fast, polished interfaces in React, Vue and Svelte, with attention to the details people actually notice |
-| 🏗️ **Backend architecture** | Clean, maintainable serverless architectures and cloud integrations |
-| ⚙️ **Automation & CI/CD** | GitHub Actions pipelines that make deployments effortless |
-| 🤖 **AI infrastructure** | Self-hosting open-source models and wiring smart APIs into practical applications |
+<table>
+  <tr>
+    <td>🎨 <b>Frontend</b></td>
+    <td>Fast, polished interfaces in React, Vue and Svelte, with attention to the details people actually notice</td>
+  </tr>
+  <tr>
+    <td>🏗️ <b>Backend architecture</b></td>
+    <td>Clean, maintainable serverless architectures and cloud integrations</td>
+  </tr>
+  <tr>
+    <td>⚙️ <b>Automation &amp; CI/CD</b></td>
+    <td>GitHub Actions pipelines that make deployments effortless</td>
+  </tr>
+  <tr>
+    <td>🤖 <b>AI infrastructure</b></td>
+    <td>Self-hosting open-source models and wiring smart APIs into practical applications</td>
+  </tr>
+</table>
 
 ## 🌱 Beyond the code
 
@@ -59,10 +71,4 @@ Serverless on Firebase and AWS, deployments that run themselves, and AI where it
 [![Portfolio](https://img.shields.io/badge/Portfolio-ondrejbures.com-e8c15a?labelColor=0b1426)](https://www.ondrejbures.com/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-ondrej--bures-0A66C2)](https://www.linkedin.com/in/ondrej-bures/)
 
-</div>
-
----
-
-<div align="center">
-<sub>Built with Node, Firebase and a windowsill full of plants.</sub>
 </div>
